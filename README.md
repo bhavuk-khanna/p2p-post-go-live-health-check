@@ -5,12 +5,6 @@ Sixty days after deploying cloud Purchase-to-Pay (P2P) automation integrated wit
 
 ---
 
-### 🎥 Executive Walkthrough
-▶️ **[Watch the 4-minute executive QBR & live validator demo](https://www.loom.com/share/your-video-id)**  
-*(A 4-minute client-style briefing for a VP of Finance and ERP Administrator covering root-cause diagnosis, live terminal validation across 15 synthetic invoices, and the 90-day stabilization roadmap.)*
-
----
-
 ### 📊 90-Day KPI Optimization Scorecard
 
 | Performance Metric | Day-60 Baseline | 90-Day Target | Net Impact | Industry Benchmark / Governance Target |

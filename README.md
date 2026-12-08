@@ -1,7 +1,3 @@
-
-
-
-
 # Post-Go-Live P2P Health-Check & Pre-Upload Invoice Validator
 
 ### 📌 Executive Overview

@@ -33,4 +33,3 @@ python validator/validate_invoices.py validator/sample_invoices_15rows.csv
 
 ### 🛡️ Synthetic Data & Portfolio Disclosure
 *All company names, vendor records, invoice numbers, amounts, and ticket metrics in this repository are entirely synthetic and created for illustrative consulting demonstration.*
-```
